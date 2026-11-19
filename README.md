@@ -4,6 +4,22 @@
 
 Spin up the ScullyOS platform on a single host with four commands. Identity, authorization, a backoffice with a built-in AI agent — all auto-MCPified and ready to build on.
 
+## Try the live demo
+
+You do not need to install anything to look around. Two hosted demos are live:
+
+- **Backoffice + AI agent** — https://backoffice.scullyos.ai/login
+  - Email: `try-demo@demo.scullyos.ai`
+  - Password: `Demo1Password`
+- **Sample application** — https://demo.scullyos.ai/login
+  - Sign up with any email, or use the shared login below.
+  - Email: `demo.signup.1790024531@demo.scullyos.ai`
+  - Password: `Demo1Password`
+
+The demo accounts are shared and low-privilege. Other visitors use them too, so the data changes often and the stack resets on a schedule. To run your own private stack, follow the steps below.
+
+---
+
 **Before you run:**
 
 - **Docker must be running.** Start Docker Desktop (or your Docker daemon) before invoking the wrappers.
