@@ -16,6 +16,8 @@ You do not need to install anything to look around. Two hosted demos are live:
   - Email: `demo.signup.1790024531@demo.scullyos.ai`
   - Password: `Demo1Password`
 
+Each login page also shows these credentials with a **Use demo credentials** button. Open either link and sign in with one click — you do not need to copy anything from here.
+
 The demo accounts are shared and low-privilege. Other visitors use them too, so the data changes often and the stack resets on a schedule. To run your own private stack, follow the steps below.
 
 ---
