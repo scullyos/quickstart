@@ -9,14 +9,9 @@ Spin up the ScullyOS platform on a single host with four commands. Identity, aut
 You do not need to install anything to look around. Two hosted demos are live:
 
 - **Backoffice + AI agent** — https://backoffice.scullyos.ai/login
-  - Email: `try-demo@demo.scullyos.ai`
-  - Password: `Demo1Password`
-- **Sample application** — https://demo.scullyos.ai/login
-  - Sign up with any email, or use the shared login below.
-  - Email: `demo.signup.1790024531@demo.scullyos.ai`
-  - Password: `Demo1Password`
+- **Sample application** — https://demo.scullyos.ai/login — or sign up with any email.
 
-Each login page also shows these credentials with a **Use demo credentials** button. Open either link and sign in with one click — you do not need to copy anything from here.
+Each login page shows a shared demo account with a **Use demo credentials** button. Open either link and sign in with one click.
 
 The demo accounts are shared and low-privilege. Other visitors use them too, so the data changes often and the stack resets on a schedule. To run your own private stack, follow the steps below.
 
